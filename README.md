@@ -14,3 +14,7 @@ git clone https://github.com/<kullaniciAdin>/kodluyoruzilkrepo.git
 
 
 ![Proje Görseli](Ekran görüntüsü 2025-10-24 150724)
+
+## Lisans
+
+[MIT](LICENSE) © 2026 Yusuf İslam Aras
